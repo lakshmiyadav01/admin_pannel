@@ -1,0 +1,61 @@
+DB: institute_management
+Collections: certificateapplications, certificaterecords, enquiries
+
+--- certificateapplications (75 docs) ---
+Fields: _id, applicationId, fullName, phoneNumber, email, dateOfBirth, address, course, certificateType, duration, status, certificateNumber, issueDate, remarks, createdAt, updatedAt, __v
+{
+  "_id": "69c0101db5a904e330383e6d",
+  "applicationId": "APP000001",
+  "fullName": "Nagmani",
+  "phoneNumber": "8544051069",
+  "email": "nagmani24act21gecv@gmail.com",
+  "dateOfBirth": "2007-01-14T00:00:00.000Z",
+  "address": "Takkar More Gudri Bazar Chapra",
+  "course": "Ethical Hacking",
+  "certificateType": "Workshop",
+  "duration": "4 days",
+  "status": "Approved",
+  "certificateNumber": "CERT000002",
+  "issueDate": "2026-03-23T16:37:42.466Z",
+  "remarks": null,
+  "createdAt": "2026-03-22T15:51:57.250Z",
+  "updatedAt": "2026-03-23T16:37:42.467Z",
+  "__v": 0
+}
+
+--- certificaterecords (54 docs) ---
+Fields: _id, certificateNumber, __v, applicationId, certificateType, course, createdAt, dateOfBirth, duration, fullName, instituteName, issueDate, status, updatedAt
+{
+  "_id": "69c1687661ead9946f5372d8",
+  "certificateNumber": "CERT000001",
+  "__v": 0,
+  "applicationId": "69c166e9b5a904e330383efe",
+  "certificateType": "Workshop",
+  "course": "Ethical Hacking",
+  "createdAt": "2026-03-23T16:21:10.718Z",
+  "dateOfBirth": "2026-03-23T00:00:00.000Z",
+  "duration": "4 Days",
+  "fullName": "Sudhir",
+  "instituteName": "SSSAM Academy",
+  "issueDate": "2026-03-23T16:21:10.474Z",
+  "status": "Verified",
+  "updatedAt": "2026-03-23T16:21:10.718Z"
+}
+
+--- enquiries (1 docs) ---
+Fields: _id, enquiryId, fullName, phoneNumber, course, customCourseName, demoType, message, status, ipAddress, createdAt, updatedAt, __v
+{
+  "_id": "69c55afc653dddbf11d06f07",
+  "enquiryId": "ENQ-MN7O8A6S-LS44JI",
+  "fullName": "Vishal kumar",
+  "phoneNumber": "9205518416",
+  "course": "Cyber Security",
+  "customCourseName": "",
+  "demoType": "Live Classes",
+  "message": "",
+  "status": "Pending",
+  "ipAddress": "10.23.153.67",
+  "createdAt": "2026-03-26T16:12:44.313Z",
+  "updatedAt": "2026-03-26T16:12:44.313Z",
+  "__v": 0
+}
